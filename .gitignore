@@ -1,0 +1,45 @@
+## General
+.DS_Store
+*.log
+*.tmp
+*.swp
+*.swo
+
+## IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+## Gradle
+.gradle/
+**/build/
+**/out/
+
+## Local configuration
+local.properties
+gradle-app.setting
+
+## Android
+captures/
+.externalNativeBuild/
+.cxx/
+
+## Keystores (do NOT commit real keys)
+*.jks
+*.keystore
+*.pem
+
+## APK / AAB artifacts
+*.apk
+*.ap_
+*.aab
+
+## Tests / Reports
+**/reports/
+**/test-results/
+
+## Misc
+.vscode/
+.env
